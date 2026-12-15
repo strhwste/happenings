@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/store",
+    "crates/plugin-api",
+    "crates/extract-ical",
+    "crates/extract-jsonld",
+    "crates/extract-recipe",
+    "crates/extract-llm",
+    "crates/output-ical",
+    "crates/output-imip",
+    "crates/server",
+]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/strhwste/happenings"
+rust-version = "1.85"
+
+[workspace.dependencies]
+happenings-core = { path = "crates/core" }
+happenings-plugin-api = { path = "crates/plugin-api" }

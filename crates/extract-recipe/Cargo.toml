@@ -1,0 +1,12 @@
+[package]
+name = "happenings-extract-recipe"
+description = "Declarative CSS recipe extractor for Happenings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+happenings-core.workspace = true
+happenings-plugin-api.workspace = true

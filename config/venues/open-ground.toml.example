@@ -1,0 +1,20 @@
+# Example venue configuration. Copy to open-ground.toml and adjust.
+
+[venue]
+name = "Open Ground"
+city = "Wuppertal"
+osm_id = ""
+
+[[channel]]
+kind = "website"
+url = "https://…"
+extractor = "recipe"
+recipe = "open-ground-website@1.0.0"
+interval = "3d"
+share = true
+
+[[channel]]
+kind = "instagram"
+profile = "…"
+extractor = "llm"
+enabled = false

@@ -1,0 +1,11 @@
+[package]
+name = "happenings-output-imip"
+description = "Calendar invitations via iMIP and reply handling for Happenings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+happenings-core.workspace = true

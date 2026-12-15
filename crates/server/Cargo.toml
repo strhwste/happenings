@@ -1,0 +1,15 @@
+[package]
+name = "happenings-server"
+description = "The Happenings instance: API, MCP server, web UI and scheduler"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "happenings"
+path = "src/main.rs"
+
+[dependencies]
+happenings-core.workspace = true
