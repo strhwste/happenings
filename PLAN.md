@@ -4,6 +4,8 @@ Happenings is built in five phases. Every phase ends at a **gate**: if the gate 
 
 Estimates assume one person working alongside a day job, with AI help for coding.
 
+All tasks are listed in [docs/roadmap/issues.tsv](docs/roadmap/issues.tsv). `scripts/bootstrap-github.sh` turns them into labels, milestones, tracking issues and sub-issues on GitHub (needs the GitHub CLI).
+
 | Phase | Effort | Goal | Gate |
 | --- | --- | --- | --- |
 | 1 · MVP | 4–8 weekends | A personal instance that reads iCal and JSON-LD sources, exports iCal and sends calendar invitations | Runs stable for 4 weeks with your 10 key venues |

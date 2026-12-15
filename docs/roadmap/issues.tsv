@@ -1,0 +1,50 @@
+phase	title	body
+1	Data model and SQLite migrations	Implement the tables from docs/architecture.md (venue, artist, event, event_artist, tag, genre, artist_genre, venue_genre, event_genre, channel, observation, annotation, dedupe_decision, follow, taste, feedback, peer) with sqlx migrations in happenings-store.\n\nDone when: migrations run on an empty file, a round-trip test stores and reads an event with its observation.
+1	Plugin API: traits and manifest format	Define the Source, Extractor, Enrichment and Output traits and parse manifest.toml into Manifest in happenings-plugin-api. The core must refuse plugins whose manifest is missing or violated.\n\nDone when: a test plugin with a manifest loads, one without is rejected.
+1	iCal extractor	Read ICS feeds into EventCandidates (summary, start, end, location, url, recurrence expanded for the next 90 days) in happenings-extract-ical.\n\nDone when: fixtures from at least two real venue feeds parse correctly.
+1	JSON-LD extractor (schema.org Event)	Find schema.org Event objects in HTML (JSON-LD, including @graph and arrays) and map them to EventCandidates in happenings-extract-jsonld.\n\nDone when: fixtures from three real venue pages parse correctly.
+1	Venue configuration in TOML with test run	Load venues and channels from config/venues/*.toml (see the example). Add `happenings venue test <name>` that fetches each channel once and prints the extracted events without saving.\n\nDone when: the Open Ground example works end to end with a real channel.
+1	Scheduler with interval per channel	Fetch each channel on its interval (default 3 days), skip unchanged content by raw hash, respect robots.txt.\n\nDone when: channels run on schedule and unchanged pages cause no extraction.
+1	Matching stage 1: simple deduplication	Merge candidates that share date, venue and a similar title into one event, keeping every observation (ADR 0007). LLM-based matching follows in phase 2.\n\nDone when: the same event from iCal and JSON-LD ends up as one event with two observations.
+1	iCal export per venue, artist and tag	Serve subscribable ICS feeds at /feeds/venue/<id>.ics, /feeds/artist/<id>.ics, /feeds/tag/<id>.ics and /feeds/me.ics in happenings-output-ical.\n\nDone when: the feeds validate and subscribe correctly in Google Calendar and Apple Calendar.
+1	Calendar invitations via iMIP and replies via IMAP	Send METHOD:REQUEST invitations to HAPPENINGS_INVITE_TO, read REPLY messages via IMAP and store them as feedback. Updates use SEQUENCE, cancellations METHOD:CANCEL (ADR 0008). Weekly cap and score threshold configurable.\n\nDone when: an invitation shows yes/no/maybe in Gmail and Outlook and the answer is stored.
+1	Radius filter by distance	Filter events by distance from HAPPENINGS_HOME_LAT/LON and a radius; geocode venues once and store coordinates.\n\nDone when: the home page and feeds respect the radius.
+1	Minimal web UI: home page	Plain, accessible HTML served by axum: "this weekend", "next weekend", followed venues, a list per category. No frontend framework (see AGENTS.md, Design).\n\nDone when: the home page lists upcoming events within the radius.
+1	docker-compose for one instance	Dockerfile and docker-compose.yml with a data volume and .env.\n\nDone when: `docker compose up` starts a working instance on a fresh machine.
+1	Gate: dogfooding with 10 venues for 4 weeks	Configure 10 real venues and run the instance for 4 weeks. Record problems as issues.\n\nDone when: it ran 4 weeks without manual fixes.
+2	HTTP API submit_candidates for external agents	Endpoint that accepts EventCandidates with provenance from agents (Hermes, opencode …), validates them and passes them to matching. Auth via token.\n\nDone when: an agent can submit candidates that appear after matching.
+2	MCP server	Expose tools: search_events, follow_venue, submit_candidates, answer_invitation, list_sources.\n\nDone when: Hermes can answer "what's on this weekend" from the instance.
+2	LLM extractor via genai with provider roles	Implement the ExtractionModel trait with genai: roles extraction, vision, matching; Ollama, Melli and any OpenAI-compatible endpoint; structured output from a schemars schema.\n\nDone when: an unstructured venue page yields correct candidates with a local model.
+2	Declarative recipe format and recipe extractor	Implement recipes/README.md: TOML recipes with CSS selectors, test page and expected result; recipes never contain code (ADR 0006).\n\nDone when: a recipe for a real venue passes its test in CI.
+2	Agent-assisted recipe creation	When adding a channel without feed or JSON-LD, ask an agent to propose a recipe with test page and expected result; the user reviews it in the test run.\n\nDone when: a new venue can be set up without writing selectors by hand.
+2	Matching stage 2: LLM for unclear pairs	Blocking in code forms candidate pairs; the LLM decides merge, enrich or new for unclear pairs. Every decision goes to dedupe_decision.\n\nDone when: a test set of known duplicates is resolved with high precision.
+2	Enrichment plugin interface and annotation storage	Enrichment plugins write annotations (target, body, provenance) in their namespace, modeled on the W3C Web Annotation Data Model. They never change core fields.\n\nDone when: an example plugin annotates events and annotations are filterable.
+2	LLM cost brake	Raw-hash cache, recipes before LLM, local before cloud, weekly budget per instance with usage per source in the log.\n\nDone when: unchanged pages cause zero LLM calls and the budget stops calls when spent.
+2	Gate: duplicate spot check	Review 100 random events from the feed and count duplicates.\n\nDone when: hardly any duplicates remain.
+3	Music plugin: ListenBrainz	Import top artists per period with MusicBrainz IDs into taste.
+3	Music plugin: Last.fm	Import top artists per period into taste.
+3	Music plugin: Spotify	Import followed artists and top artists via the user's own Development Mode client ID.
+3	Music plugin: Apple Music	Import library and favorite artists via MusicKit (needs Apple Developer Program). Low priority.
+3	Entity resolution: MusicBrainz, OSM, Wikidata	Link artists to MusicBrainz IDs and venues to OSM/Wikidata IDs to avoid duplicates across spellings.
+3	Genre tree and inheritance rule	Genre tree with schema.org types as roots and MusicBrainz genres for music; event genres from source, else headliners, else venue profile, with origin stored.
+3	Explainable scoring	Score from artist affinity, genre, followed venue, distance, friends and past answers; the UI shows the top reasons per suggestion.
+3	Local embeddings in sqlite-vec	Compute embeddings for events with a local model and compare new events with accepted ones (ADR 0009).
+3	Learning from calendar answers	Use feedback (accept strong, decline strong negative, maybe weak) to adjust weights and the embedding profile.
+3	Artist alert in travel radius and presale alert	Notify when a high-scoring artist announces a show within the travel radius; invite to onsale_start/presale_start when known.
+3	Exhibitions and running times	ExhibitionEvent with period and opening hours, "on now" section, reminder two weeks before the end, no daily invitations.
+3	UI plugin system: sidebar panels and home cards	Web components loaded per manifest, with access only to declared namespaces via the local API.
+3	SDG-check enrichment plugin and SDG profile panel	Reference plugins: annotate talks and exhibitions with SDGs; panel shows your SDG profile and an organizer's SDG focus.
+3	Gate: more accepts than declines	Track invitation answers over four weeks.
+4	Protocol prototype: AT Protocol versus ActivityPub	Prototype publishing and reading events with community.lexicon.calendar.event (AT Protocol) and with FEP-8a8e (ActivityPub). Replace ADR 0011 with the decision.
+4	Record types: observation, annotation, recipe	Define the network schemas and propose them to the Lexicon Community or as an FEP.
+4	Index node with PostgreSQL and PostGIS	Separate binary that collects public records, offers search, duplicate hints and "recently read" information.
+4	Recipe registry with health and orphaned sources	Versioned recipes shared via the index, with last success, number of instances and orphan status.
+4	Trust: follow and mute instances, namespace subscriptions	Accept data only from followed instances; annotation namespaces are opt-in.
+4	Visibility levels and circles	Public, unlisted, circle, private; circles by invitation, never indexed; topic-and-area subscriptions for public school events.
+4	Friends and RSVP sharing	Friends as followers; RSVPs visible to followers or circles only.
+4	Fediverse bridge	One ActivityPub actor per followed venue and artist ("unofficial calendar"), one per person; Mastodon, Gancio and Mobilizon can follow.
+4	Venue suggestions	Suggest venues with similar genre profiles nearby and venues your friends follow, only when a working source exists.
+4	Gate: second instance syncs both ways	Run a second instance and verify events, observations and RSVPs sync in both directions.
+5	Set up happenings-instagram repository	Separate repository for the Instagram channel plugin (ADR 0012).
+5	Instagram posts, logged out, with vision extraction	Read public posts at low frequency, extract events from captions and images with a vision model, delete images afterwards.
+5	Instagram Stories as explicit opt-in	Stories with a secondary account only, clear warning in the UI, daily fetch, never enabled by default.
