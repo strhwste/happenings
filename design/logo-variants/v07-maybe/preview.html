@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>happenings — logo variant 07 “Maybe” (Ripple)</title>
+<style>
+  :root {
+    --sheet: #f5f0eb;
+    --ink: #FF4D00;
+    --text: #1c1b1a;
+    --muted: #6d675f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--sheet);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.5;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  .lede { color: var(--muted); margin: 0 0 8px; max-width: 62ch; }
+  h2 {
+    font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 48px 0 12px; font-weight: 600;
+  }
+  .panel { border-radius: 10px; padding: 28px; }
+  .panel.white { background: #ffffff; color: #000; }
+  .panel.black { background: #000000; color: #fff; }
+  .row { display: flex; gap: 28px; align-items: flex-end; flex-wrap: wrap; }
+  .cell { text-align: center; }
+  .cell .label { font-size: 0.75rem; color: var(--muted); margin-top: 8px; }
+  .panel.black .label { color: #9a9a9a; }
+  svg { display: block; }
+  .hero svg { width: 256px; height: 256px; margin: 0 auto; }
+  .caption { font-size: 0.85rem; color: var(--muted); margin-top: 14px; }
+  .panel.black .caption { color: #9a9a9a; }
+  .size16 svg { width: 16px; height: 16px; }
+  .size32 svg { width: 32px; height: 32px; }
+  .size64 svg { width: 64px; height: 64px; }
+  .circle { border-radius: 50%; overflow: hidden; display: inline-block; }
+  .circle.light { background: #ffffff; }
+  .circle.dark { background: #000000; }
+  .circle svg { width: 128px; height: 128px; }
+  .headermock {
+    display: flex; align-items: center;
+    background: #ffffff; border: 1px solid #e2ddd6; border-radius: 8px;
+    padding: 12px 18px; width: fit-content; color: #000;
+  }
+  .headermock.dark { background: #000000; border-color: #000; color: #fff; }
+  .lockup40 svg { height: 40px; width: auto; }
+  .tabstrip { background: #ddd7cf; border-radius: 10px 10px 0 0; padding: 8px 8px 0; width: fit-content; }
+  .tabmock {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #ffffff; border: 1px solid #d8d2ca; border-bottom: none;
+    border-radius: 8px 8px 0 0; padding: 8px 14px; width: 230px; color: #000;
+  }
+  .tabmock svg { width: 16px; height: 16px; flex: none; }
+  .tabmock .title { font-size: 0.8rem; color: #333; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tabmock .close { margin-left: auto; color: #999; font-size: 0.9rem; }
+  .tabbody { background: #ffffff; border: 1px solid #d8d2ca; border-radius: 0 8px 8px 8px; padding: 14px; width: 248px; font-size: 0.8rem; color: var(--muted); }
+  .swatches { display: flex; gap: 20px; flex-wrap: wrap; }
+  .swatch { font-size: 0.8rem; color: var(--muted); }
+  .swatch .chip { width: 72px; height: 44px; border-radius: 6px; margin-bottom: 6px; border: 1px solid rgba(0,0,0,0.15); }
+  .note { font-size: 0.85rem; color: var(--muted); max-width: 64ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>happenings — logo variant 07, route “Maybe”</h1>
+  <p class="lede">Concept: <strong>Ripple</strong>. A yes-check settles onto a maybe-wave —
+  the RSVP tilde becomes water: an honest “yes, or maybe — it lands either way,” and the ripple
+  carries outward through the federated network.</p>
+
+  <h2>The mark — black on white</h2>
+  <div class="panel white hero">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg>
+    <p class="caption">Ripple — a chunky check whose vertex melts into a maybe-tilde wave. Shown at 256&nbsp;px.</p>
+  </div>
+
+  <h2>Reversed — white on black</h2>
+  <div class="panel black hero">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg>
+  </div>
+
+  <h2>Size test — 16 / 32 / 32 / 64 at real size</h2>
+  <div class="panel white">
+    <div class="row">
+      <div class="cell size16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">16</div></div>
+      <div class="cell size32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">32</div></div>
+      <div class="cell size32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">32</div></div>
+      <div class="cell size64"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">64</div></div>
+    </div>
+  </div>
+  <div class="panel black" style="margin-top:16px">
+    <div class="row">
+      <div class="cell size16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">16</div></div>
+      <div class="cell size32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">32</div></div>
+      <div class="cell size32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">32</div></div>
+      <div class="cell size64"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label">64</div></div>
+    </div>
+  </div>
+
+  <h2>Color version — ink orange on white and black</h2>
+  <div class="panel white" style="color:#FF4D00">
+    <div class="row">
+      <div class="cell size64"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label" style="color:#FF4D00">mark, 64</div></div>
+      <div class="cell lockup40" style="color:#000"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 547.4 136" fill="currentColor">
+  <g transform="translate(-10.20 26.90) scale(1.200)" style="color:#FF4D00">
+    <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(82.40 0)" style="color:#000000">
+    <path d="M 6 6 L 6 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 6 56 C 10 45, 30 45, 32 60 L 32 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 52 65 A 16 16 0 1 1 84 65 A 16 16 0 1 1 52 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 84 44 L 84 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 44 L 104 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 65 A 16 16 0 1 1 136 65 A 16 16 0 1 1 104 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 44 L 156 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 65 A 16 16 0 1 1 188 65 A 16 16 0 1 1 156 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 236 77 C 231 85, 215 87, 209 76 C 203 65, 205 50, 218 46 C 231 42, 239 52, 238 62 L 207 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 44 L 256 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 56 C 260 45, 280 45, 282 60 L 282 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 302 44 L 302 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 27 L 304 25" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 44 L 322 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 56 C 326 45, 346 45, 348 60 L 348 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 65 A 16 16 0 1 1 400 65 A 16 16 0 1 1 368 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 44 L 400 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 100 C 400 112, 390 114, 384 106 C 378 98, 370 100, 367 107" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 447 52 C 442 45, 427 44, 425 54 C 423 64, 442 64, 442 73 C 442 84, 428 87, 423 79" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg><div class="label" style="color:var(--muted)">lockup, 40&nbsp;px tall</div></div>
+    </div>
+    <p class="caption">Ink orange <code>#FF4D00</code> — the single unexpected ink. Wordmark stays black.</p>
+  </div>
+  <div class="panel black" style="color:#FF4D00; margin-top:16px">
+    <div class="row">
+      <div class="cell size64"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg><div class="label" style="color:#FF4D00">mark, 64</div></div>
+      <div class="cell lockup40"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 547.4 136" fill="currentColor">
+  <g transform="translate(-10.20 26.90) scale(1.200)" style="color:#FF4D00">
+    <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(82.40 0)" style="color:#ffffff">
+    <path d="M 6 6 L 6 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 6 56 C 10 45, 30 45, 32 60 L 32 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 52 65 A 16 16 0 1 1 84 65 A 16 16 0 1 1 52 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 84 44 L 84 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 44 L 104 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 65 A 16 16 0 1 1 136 65 A 16 16 0 1 1 104 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 44 L 156 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 65 A 16 16 0 1 1 188 65 A 16 16 0 1 1 156 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 236 77 C 231 85, 215 87, 209 76 C 203 65, 205 50, 218 46 C 231 42, 239 52, 238 62 L 207 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 44 L 256 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 56 C 260 45, 280 45, 282 60 L 282 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 302 44 L 302 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 27 L 304 25" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 44 L 322 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 56 C 326 45, 346 45, 348 60 L 348 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 65 A 16 16 0 1 1 400 65 A 16 16 0 1 1 368 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 44 L 400 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 100 C 400 112, 390 114, 384 106 C 378 98, 370 100, 367 107" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 447 52 C 442 45, 427 44, 425 54 C 423 64, 442 64, 442 73 C 442 84, 428 87, 423 79" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg><div class="label" style="color:#9a9a9a">lockup on black</div></div>
+    </div>
+    <p class="caption">Reversed: ink orange <code>#FF4D00</code> on <code>#000000</code>.</p>
+  </div>
+
+  <h2>Palette</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#000000"></div>Black #000000</div>
+    <div class="swatch"><div class="chip" style="background:#ffffff"></div>White #FFFFFF</div>
+    <div class="swatch"><div class="chip" style="background:#FF4D00"></div>Ink orange #FF4D00</div>
+  </div>
+
+  <h2>Round avatar crop</h2>
+  <div class="panel white">
+    <div class="row" style="align-items:center">
+      <span class="circle light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg></span>
+      <span class="circle dark" style="color:#fff"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+</svg></span>
+      <p class="note">The mark is fitted to the inscribed circle (all stroke extremes stay inside
+      radius 31 of 32), so a round avatar crop never clips the check tip or the wave.</p>
+    </div>
+  </div>
+
+  <h2>Lockup at header size (~40 px tall)</h2>
+  <div class="headermock lockup40">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 547.4 136" fill="currentColor">
+  <g transform="translate(-10.20 26.90) scale(1.200)">
+    <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(82.40 0)">
+    <path d="M 6 6 L 6 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 6 56 C 10 45, 30 45, 32 60 L 32 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 52 65 A 16 16 0 1 1 84 65 A 16 16 0 1 1 52 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 84 44 L 84 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 44 L 104 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 65 A 16 16 0 1 1 136 65 A 16 16 0 1 1 104 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 44 L 156 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 65 A 16 16 0 1 1 188 65 A 16 16 0 1 1 156 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 236 77 C 231 85, 215 87, 209 76 C 203 65, 205 50, 218 46 C 231 42, 239 52, 238 62 L 207 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 44 L 256 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 56 C 260 45, 280 45, 282 60 L 282 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 302 44 L 302 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 27 L 304 25" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 44 L 322 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 56 C 326 45, 346 45, 348 60 L 348 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 65 A 16 16 0 1 1 400 65 A 16 16 0 1 1 368 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 44 L 400 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 100 C 400 112, 390 114, 384 106 C 378 98, 370 100, 367 107" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 447 52 C 442 45, 427 44, 425 54 C 423 64, 442 64, 442 73 C 442 84, 428 87, 423 79" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+  </div>
+  <div class="headermock dark lockup40" style="margin-top:12px">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 547.4 136" fill="currentColor">
+  <g transform="translate(-10.20 26.90) scale(1.200)" style="color:#FF4D00">
+    <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(82.40 0)" style="color:#ffffff">
+    <path d="M 6 6 L 6 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 6 56 C 10 45, 30 45, 32 60 L 32 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 52 65 A 16 16 0 1 1 84 65 A 16 16 0 1 1 52 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 84 44 L 84 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 44 L 104 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 104 65 A 16 16 0 1 1 136 65 A 16 16 0 1 1 104 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 44 L 156 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 156 65 A 16 16 0 1 1 188 65 A 16 16 0 1 1 156 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 236 77 C 231 85, 215 87, 209 76 C 203 65, 205 50, 218 46 C 231 42, 239 52, 238 62 L 207 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 44 L 256 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 256 56 C 260 45, 280 45, 282 60 L 282 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 302 44 L 302 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 300 27 L 304 25" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 44 L 322 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 322 56 C 326 45, 346 45, 348 60 L 348 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 368 65 A 16 16 0 1 1 400 65 A 16 16 0 1 1 368 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 44 L 400 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 400 100 C 400 112, 390 114, 384 106 C 378 98, 370 100, 367 107" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 447 52 C 442 45, 427 44, 425 54 C 423 64, 442 64, 442 73 C 442 84, 428 87, 423 79" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+  </div>
+
+  <h2>Wordmark</h2>
+  <div class="panel white">
+    <div style="max-width:560px;color:#000"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 460 132" fill="currentColor">
+  <path d="M 6 6 L 6 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 6 56 C 10 45, 30 45, 32 60 L 32 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 52 65 A 16 16 0 1 1 84 65 A 16 16 0 1 1 52 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 84 44 L 84 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 104 44 L 104 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 104 65 A 16 16 0 1 1 136 65 A 16 16 0 1 1 104 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 156 44 L 156 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 156 65 A 16 16 0 1 1 188 65 A 16 16 0 1 1 156 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 236 77 C 231 85, 215 87, 209 76 C 203 65, 205 50, 218 46 C 231 42, 239 52, 238 62 L 207 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 256 44 L 256 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 256 56 C 260 45, 280 45, 282 60 L 282 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 302 44 L 302 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 300 27 L 304 25" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322 44 L 322 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322 56 C 326 45, 346 45, 348 60 L 348 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 368 65 A 16 16 0 1 1 400 65 A 16 16 0 1 1 368 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 400 44 L 400 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 400 100 C 400 112, 390 114, 384 106 C 378 98, 370 100, 367 107" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 447 52 C 442 45, 427 44, 425 54 C 423 64, 442 64, 442 73 C 442 84, 428 87, 423 79" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+    <p class="caption">Fully hand-drawn lowercase monoline — no font. Custom details: the tilted
+    i-dot and the g-tail that curls into a mini-tilde wave.</p>
+  </div>
+  <div class="panel black" style="margin-top:16px">
+    <div style="max-width:560px;color:#fff"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 460 132" fill="currentColor">
+  <path d="M 6 6 L 6 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 6 56 C 10 45, 30 45, 32 60 L 32 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 52 65 A 16 16 0 1 1 84 65 A 16 16 0 1 1 52 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 84 44 L 84 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 104 44 L 104 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 104 65 A 16 16 0 1 1 136 65 A 16 16 0 1 1 104 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 156 44 L 156 118" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 156 65 A 16 16 0 1 1 188 65 A 16 16 0 1 1 156 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 236 77 C 231 85, 215 87, 209 76 C 203 65, 205 50, 218 46 C 231 42, 239 52, 238 62 L 207 62" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 256 44 L 256 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 256 56 C 260 45, 280 45, 282 60 L 282 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 302 44 L 302 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 300 27 L 304 25" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322 44 L 322 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322 56 C 326 45, 346 45, 348 60 L 348 86" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 368 65 A 16 16 0 1 1 400 65 A 16 16 0 1 1 368 65 Z" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 400 44 L 400 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 400 100 C 400 112, 390 114, 384 106 C 378 98, 370 100, 367 107" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 447 52 C 442 45, 427 44, 425 54 C 423 64, 442 64, 442 73 C 442 84, 428 87, 423 79" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+  </div>
+
+  <h2>Favicon — 16 px browser tab</h2>
+  <div class="tabstrip">
+    <div class="tabmock">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path d="M 19 14.5 L 30 35.5 L 50 14" fill="none" stroke="currentColor" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 14 43.5 C 21.6 36.2 24.4 36.2 32 43.5 C 39.6 50.8 42.4 50.8 50 43.5" fill="none" stroke="currentColor" stroke-width="12.5" stroke-linecap="round"/>
+</svg>
+      <span class="title">happenings</span>
+      <span class="close">×</span>
+    </div>
+  </div>
+  <div class="tabbody">The favicon is the same geometry with the stroke thickened to 12.5
+  (ink 33% at 16&nbsp;px vs 29% for the mark) — bolder in the tab slot, and still round-crop
+  safe. Circular avatars use mark.svg.</div>
+
+  <h2>Notes</h2>
+  <p class="note">Black &amp; white is the real logo (solid strokes, no gradients). The color version
+  adds exactly one ink: riso-style orange #FF4D00 (3.3:1 on white, 6.3:1 on black). Everything on this
+  sheet is inline SVG + system fonts — no JavaScript, no animation, no external resources.</p>
+</main>
+</body>
+</html>
