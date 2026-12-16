@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Happenings mark">
+  <title>Happenings — marquee plaque mark</title>
+  <!-- Marquee plaque with pointer tip, row of 4 static bulbs, knocked-out "h". Single color via currentColor. -->
+  <path fill="currentColor" fill-rule="evenodd" d="M5 9 L31 9 L43 24 L31 39 L5 39 Z
+    M8 17 H14 V35 H8 Z
+    M8 26.5 A9.5 9.5 0 0 1 27 26.5 L23.5 26.5 A3.5 3.5 0 0 0 14 26.5 Z
+    M21 26.5 H27 V35 H21 Z
+    M6.2 12.6 A2.4 2.4 0 1 0 11 12.6 A2.4 2.4 0 1 0 6.2 12.6 Z
+    M13 12.6 A2.4 2.4 0 1 0 17.8 12.6 A2.4 2.4 0 1 0 13 12.6 Z
+    M19.8 12.6 A2.4 2.4 0 1 0 24.6 12.6 A2.4 2.4 0 1 0 19.8 12.6 Z
+    M26.6 12.6 A2.4 2.4 0 1 0 31.4 12.6 A2.4 2.4 0 1 0 26.6 12.6 Z"/>
+</svg>

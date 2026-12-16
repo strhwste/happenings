@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 54 320 356" role="img" aria-label="happenings">
+  <g>
+  <rect x="155" y="64" width="40" height="36" fill="currentColor"/>
+  <rect x="305" y="64" width="40" height="36" fill="currentColor"/>
+  <rect x="100" y="100" width="300" height="40" fill="currentColor"/>
+  <path fill-rule="evenodd" fill="currentColor" d="M 100 152 H 400 V 400 H 100 Z M 178 176 H 226 V 252 H 322 V 376 H 274 V 300 H 226 V 376 H 178 Z"/>
+  </g>
+</svg>

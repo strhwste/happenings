@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 40" role="img" aria-label="happenings">
+  <title>happenings wordmark</title>
+  <desc>Lowercase geometric wordmark, every letter drawn as a path. The two p descenders are cut at 45 degrees, echoing the torn stub.</desc>
+  <g fill="currentColor">
+    <!-- h -->
+    <path d="M0 2 H4 V14 H16 V28 H12 V18 H4 V28 H0 Z"/>
+    <!-- a: ring bowl + right stem -->
+    <path fill-rule="evenodd" d="M20 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M24 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+    <path d="M30 14 H34 V28 H30 Z"/>
+    <!-- p: stem with 45° cut tail + ring bowl -->
+    <path d="M38 14 H42 V34 L38 38 Z"/>
+    <path fill-rule="evenodd" d="M40 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M44 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+    <!-- p (second): same, mirrored cut direction kept identical -->
+    <path d="M58 14 H62 V34 L58 38 Z"/>
+    <path fill-rule="evenodd" d="M60 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M64 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+    <!-- e: ring + crossbar + aperture notch at lower right -->
+    <path fill-rule="evenodd" d="M78 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M82 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z M88 23 H93 V27.5 H88 Z"/>
+    <path d="M78 19 H92 V23 H78 Z"/>
+    <!-- n -->
+    <path d="M96 14 H112 V28 H108 V18 H100 V28 H96 Z"/>
+    <!-- i: stem + round dot -->
+    <path d="M116 14 H120 V28 H116 Z"/>
+    <path d="M116 9 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 Z"/>
+    <!-- n -->
+    <path d="M124 14 H140 V28 H136 V18 H128 V28 H124 Z"/>
+    <!-- g: ring bowl + straight tail with left hook -->
+    <path fill-rule="evenodd" d="M144 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M148 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+    <path d="M154 21 H158 V38 H154 Z"/>
+    <path d="M146 34 H158 V38 H146 Z"/>
+    <!-- s: blocky stencil S, two open notches -->
+    <path d="M164 14 H178 V17 H168 V19 H178 V26 H176 V28 H164 V24 H174 V22 H164 Z"/>
+  </g>
+</svg>

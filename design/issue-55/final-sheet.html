@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happenings — identity exploration, final sheet (issue #55)</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: #efe9e1; color: #1a1a1a; }
+  header { padding: 24px 32px; border-bottom: 3px solid #1a1a1a; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  header p { margin: 0; font-size: 13px; color: #555; max-width: 70ch; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(430px, 1fr)); gap: 24px; padding: 24px 32px; }
+  section { background: #fff; border: 2px solid #1a1a1a; padding: 16px; }
+  section.cut { border-style: dashed; opacity: .75; }
+  section.rec { border-width: 4px; }
+  h2 { font-size: 15px; margin: 0 0 4px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; margin-bottom: 8px; }
+  .tag.short { background: #1a1a1a; color: #fff; }
+  .tag.cut { background: #b3261e; color: #fff; }
+  .tag.rec { background: #e03e36; color: #fff; }
+  .tag.pending { background: #777; color: #fff; }
+  p.note { font-size: 12px; color: #444; margin: 0 0 12px; }
+  .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+  .cell { display: flex; align-items: center; justify-content: center; border: 1px dashed #bbb; padding: 8px; }
+  .dark { background: #111; }
+  img.big { width: 110px; height: 110px; }
+  img.s16 { width: 16px; height: 16px; } img.s32 { width: 32px; height: 32px; } img.s64 { width: 64px; height: 64px; }
+  img.lock { max-height: 36px; width: auto; }
+  .circle { border-radius: 50%; overflow: hidden; }
+  .lbl { font-size: 11px; color: #777; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Happenings — identity exploration, final sheet</h1>
+  <p>Ten routes, one brief (design/brief.md). Black &amp; white first, 16 px and round-crop tested, no gradients,
+  no blinking, no AI-logo tropes. Rework rounds run where the orchestrator's critique failed a variant.
+  Verdicts are the orchestrator's honest reads, not the agents' claims.</p>
+</header>
+<main>
+
+<section id="v10" class="rec">
+  <h2>v10 — Sidewalk (A-board / sandwich board)</h2>
+  <span class="tag rec">RECOMMENDED</span>
+  <p class="note">A-frame sign with hinge cap, negative-space poster face, two chalk marks. Custom 123Marker
+  wordmark with hand-drawn "i". Ink #E03E36. Holds at 16 px; round crop clean.</p>
+  <div class="row"><img class="big" src="../logo-variants/v10-staender/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v10-staender/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v10-staender/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v10-staender/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v10-staender/favicon.svg"></span>
+    <span class="cell circle"><img class="s64" src="../logo-variants/v10-staender/mark.svg"></span>
+  </div>
+</section>
+
+<section id="v05">
+  <h2>v05 — Marquee (theater signboard)</h2>
+  <span class="tag short">SHORTLIST</span>
+  <p class="note">Plaque + pointer + four static bulbs + knocked-out "h". Fully custom stroke wordmark.
+  Strongest semantic fit ("the sign announces what's on"). Bulbs dissolve at 16 px — favicon drops them by design.</p>
+  <div class="row"><img class="big" src="../logo-variants/v05-marquee/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v05-marquee/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v05-marquee/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v05-marquee/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v05-marquee/favicon.svg"></span>
+    <span class="cell circle"><img class="s64" src="../logo-variants/v05-marquee/mark.svg"></span>
+  </div>
+</section>
+
+<section id="v01">
+  <h2>v01 — Kiosk (gig-poster wordmark)</h2>
+  <span class="tag short">SHORTLIST</span>
+  <p class="note">Alfa Slab One "h" monogram + stacked hap/pen/ings poster block, ink #FF4F00.
+  Most "printed matter" energy. Weakness: off-the-shelf font; only the stacking is custom.</p>
+  <div class="row"><img class="big" src="../logo-variants/v01-kiosk/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v01-kiosk/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v01-kiosk/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v01-kiosk/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v01-kiosk/favicon.svg"></span>
+    <span class="cell circle"><img class="s64" src="../logo-variants/v01-kiosk/mark.svg"></span>
+  </div>
+</section>
+
+<section id="v08">
+  <h2>v08 — Gremlin (living gig flyer)</h2>
+  <span class="tag short">SHORTLIST</span>
+  <p class="note">Mascot: flyer blob, stick legs, one eye. Most memorable silhouette; passes the memory test.
+  Risk: mascot aging / children's-app read if the eye gets cuter.</p>
+  <div class="row"><img class="big" src="../logo-variants/v08-gremlin/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v08-gremlin/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v08-gremlin/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v08-gremlin/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v08-gremlin/favicon.svg"></span>
+    <span class="cell circle"><img class="s64" src="../logo-variants/v08-gremlin/mark.svg"></span>
+  </div>
+</section>
+
+<section id="v03">
+  <h2>v03 — Blocks (calendar-grid venue)</h2>
+  <span class="tag short">SHORTLIST</span>
+  <p class="note">Booked-out month block with binding tabs and knocked-out "h". Charming; the "venue as building"
+  read may be a feature. Weakness: the h stroke is ~1.5 px at 16 px — borderline.</p>
+  <div class="row"><img class="big" src="../logo-variants/v03-blocks/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v03-blocks/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v03-blocks/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v03-blocks/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v03-blocks/favicon.svg"></span>
+    <span class="cell circle"><img class="s64" src="../logo-variants/v03-blocks/mark.svg"></span>
+  </div>
+</section>
+
+<section id="v02">
+  <h2>v02 — Stub (torn ticket stub, reworked)</h2>
+  <span class="tag short">SHORTLIST</span>
+  <p class="note">Rework passed: portrait stub + full-width zigzag tear, reads at every size. Wordmark's 45°-cut
+  p-descenders echo the tear. Quiet and honest — least character of the shortlist.</p>
+  <div class="row"><img class="big" src="../logo-variants/v02-stub/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v02-stub/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v02-stub/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v02-stub/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v02-stub/favicon.svg"></span>
+    <span class="cell circle"><img class="s64" src="../logo-variants/v02-stub/mark.svg"></span>
+  </div>
+</section>
+
+<section id="v09" class="cut">
+  <h2>v09 — Säule (Litfaßsäule)</h2>
+  <span class="tag cut">NOT TOP — WORDMARK CLASH</span>
+  <p class="note">Two reworks: v1 read as chess piece, v2 as locker. Final geometry (slender tube, flush cap,
+  thin bands, stepped rip) now passes the squint test. But the Pacifico cursive wordmark fights the brutal
+  column geometry. Concept charm retained; needs a redrawn wordmark to ever be top-tier.</p>
+  <div class="row"><img class="big" src="../logo-variants/v09-saeule/mark.svg" alt="mark">
+    <img class="lock" src="../logo-variants/v09-saeule/lockup.svg" alt="lockup"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v09-saeule/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v09-saeule/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v09-saeule/favicon.svg"></span>
+  </div>
+</section>
+
+<section id="v06" class="cut">
+  <h2>v06 — Door (venue portal, reworked)</h2>
+  <span class="tag cut">CUT</span>
+  <p class="note">Bolt cliché replaced by "h"-in-portal (good decision), but the arched silhouette now reads as
+  tombstone / app "home" icon, and the colour lockup has a kerning bug ("happ␣enings"). Improved, still cut.</p>
+  <div class="row"><img class="big" src="../logo-variants/v06-door/mark.svg" alt="mark"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v06-door/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v06-door/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v06-door/favicon.svg"></span>
+  </div>
+</section>
+
+<section id="v04" class="cut">
+  <h2>v04 — Breakout (cracked rings)</h2>
+  <span class="tag cut">CUT</span>
+  <p class="note">Cracked rings read as loading spinner / vinyl / target; 16 px gaps clog into a generic disc.
+  The Fraunces wordmark is the best part of this variant.</p>
+  <div class="row"><img class="big" src="../logo-variants/v04-ripple/mark.svg" alt="mark"></div>
+  <div class="row">
+    <span class="cell"><img class="s16" src="../logo-variants/v04-ripple/favicon.svg"></span>
+    <span class="cell"><img class="s32" src="../logo-variants/v04-ripple/favicon.svg"></span>
+    <span class="cell"><img class="s64" src="../logo-variants/v04-ripple/favicon.svg"></span>
+  </div>
+</section>
+
+<section id="v07">
+  <h2>v07 — Maybe (RSVP triad)</h2>
+  <span class="tag pending">PENDING</span>
+  <p class="note">Route still in flight at sheet time; mark only on disk. Verdict to follow.</p>
+</section>
+
+</main>
+</body>
+</html>

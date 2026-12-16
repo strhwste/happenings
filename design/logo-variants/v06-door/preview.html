@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happenings — v06 "Open Door" logo sheet</title>
+<style>
+  :root {
+    --ink: #201a15;
+    --paper: #f5f0eb;
+    --card: #ffffff;
+    --red: #e04a23;
+    --sheet: #f5f0eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--sheet);
+    color: var(--ink);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p.sub { margin: 0 0 32px; color: #6b6157; }
+  section { margin: 0 0 40px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: #6b6157; margin: 0 0 12px; }
+  .card {
+    background: var(--card);
+    border: 1px solid #e2d9cf;
+    border-radius: 6px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .card.dark { background: #171310; border-color: #171310; }
+  .label { font-size: 12px; color: #6b6157; }
+  .card.dark .label { color: #a89c8f; }
+  .row { display: flex; align-items: flex-end; gap: 28px; flex-wrap: wrap; }
+  .cell { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .crop {
+    width: 96px; height: 96px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .crop.on-paper { background: #ffffff; border: 1px solid #e2d9cf; }
+  .crop.on-ink { background: #171310; }
+  .tabbar { background: #ded5c9; border-radius: 8px 8px 0 0; padding: 8px 12px 0; display: inline-block; }
+  .tab {
+    background: #ffffff;
+    border-radius: 8px 8px 0 0;
+    padding: 6px 12px;
+    display: flex; align-items: center; gap: 8px;
+    font-size: 12px; color: #4d463e;
+    max-width: 320px;
+  }
+  .tab .x { color: #8b8177; margin-left: 8px; }
+  figure { margin: 0; }
+  figcaption { font-size: 13px; color: #6b6157; margin-top: 10px; }
+  code { font-size: 12px; background: #ece5db; padding: 1px 5px; border-radius: 4px; }
+  .card.dark code { background: #2a241e; color: #d8cec2; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Happenings — v06 “Open Door”</h1>
+  <p class="sub">Venue doorway with the brand “h” cut out of it as negative space. Solid fills only.</p>
+
+  <!-- 1. Black mark on white, big -->
+  <section>
+    <h2>1 · Mark, black on white</h2>
+    <div class="card">
+      <figure>
+        <svg width="256" height="256" viewBox="0 0 64 64" fill="#201a15" aria-label="Open Door mark">
+          <path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+        </svg>
+        <figcaption><strong>Open Door</strong> — a solid doorway with an “h” cut out of it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. White mark on black -->
+  <section>
+    <h2>2 · Mark, white on black</h2>
+    <div class="card dark">
+      <svg width="256" height="256" viewBox="0 0 64 64" fill="#ffffff" aria-label="Open Door mark, white on black">
+        <path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 3. Size test -->
+  <section>
+    <h2>3 · Size test — 16 / 32 / 32 / 64 px</h2>
+    <div class="card">
+      <span class="label">white ground</span>
+      <div class="row">
+        <div class="cell"><svg width="16" height="16" viewBox="0 0 64 64" fill="#201a15"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">16</span></div>
+        <div class="cell"><svg width="32" height="32" viewBox="0 0 64 64" fill="#201a15"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">32</span></div>
+        <div class="cell"><svg width="32" height="32" viewBox="0 0 64 64" fill="#201a15"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">32</span></div>
+        <div class="cell"><svg width="64" height="64" viewBox="0 0 64 64" fill="#201a15"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">64</span></div>
+      </div>
+    </div>
+    <div class="card dark" style="margin-top: 12px;">
+      <span class="label">dark ground</span>
+      <div class="row">
+        <div class="cell"><svg width="16" height="16" viewBox="0 0 64 64" fill="#ffffff"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">16</span></div>
+        <div class="cell"><svg width="32" height="32" viewBox="0 0 64 64" fill="#ffffff"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">32</span></div>
+        <div class="cell"><svg width="32" height="32" viewBox="0 0 64 64" fill="#ffffff"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">32</span></div>
+        <div class="cell"><svg width="64" height="64" viewBox="0 0 64 64" fill="#ffffff"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg><span class="label">64</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Colour versions -->
+  <section>
+    <h2>4 · Colour versions</h2>
+    <div class="card">
+      <figure>
+        <svg width="128" height="128" viewBox="0 0 64 64" fill="#e04a23" aria-label="Open Door mark in poster red">
+          <path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+        </svg>
+        <figcaption>Mark, poster red <code>#e04a23</code></figcaption>
+      </figure>
+      <figure>
+        <svg width="300" height="59" viewBox="0 0 508 100" aria-label="happenings wordmark in ink">
+          <g fill="#201a15">
+            <path d="M0 70 V6 H10 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+            <path transform="translate(56,0)" fill-rule="evenodd" d="M34 30 H44 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(112,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(168,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(224,0)" fill-rule="evenodd" d="M10 30 H30 A10 10 0 0 1 40 40 V55 H26 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M13 40 H27 A3 3 0 0 1 30 43 V44 A3 3 0 0 1 27 47 H13 A3 3 0 0 1 10 44 V43 A3 3 0 0 1 13 40 Z"/>
+            <path transform="translate(276,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+            <path transform="translate(332,0)" d="M0 30 H10 V70 H0 Z M2 18 H8 V25 H2 Z"/>
+            <path transform="translate(356,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+            <path transform="translate(412,0)" fill-rule="evenodd" d="M34 30 H44 V84 A10 10 0 0 1 34 94 H14 V84 H34 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(468,0)" d="M0 29 H40 V39 H10 V45 H40 V70 H0 V61 H30 V55 H0 Z"/>
+          </g>
+        </svg>
+        <figcaption>Wordmark, ink <code>#201a15</code></figcaption>
+      </figure>
+    </div>
+    <div class="card dark" style="margin-top: 12px;">
+      <figure>
+        <svg width="128" height="128" viewBox="0 0 64 64" fill="#e04a23">
+          <path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+        </svg>
+        <figcaption>Mark <code>#e04a23</code> + wordmark paper <code>#f5f0eb</code></figcaption>
+      </figure>
+      <figure>
+        <svg width="300" height="59" viewBox="0 0 508 100">
+          <g fill="#f5f0eb">
+            <path d="M0 70 V6 H10 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+            <path transform="translate(56,0)" fill-rule="evenodd" d="M34 30 H44 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(112,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(168,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(224,0)" fill-rule="evenodd" d="M10 30 H30 A10 10 0 0 1 40 40 V55 H26 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M13 40 H27 A3 3 0 0 1 30 43 V44 A3 3 0 0 1 27 47 H13 A3 3 0 0 1 10 44 V43 A3 3 0 0 1 13 40 Z"/>
+            <path transform="translate(276,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+            <path transform="translate(332,0)" d="M0 30 H10 V70 H0 Z M2 18 H8 V25 H2 Z"/>
+            <path transform="translate(356,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+            <path transform="translate(412,0)" fill-rule="evenodd" d="M34 30 H44 V84 A10 10 0 0 1 34 94 H14 V84 H34 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+            <path transform="translate(468,0)" d="M0 29 H40 V39 H10 V45 H40 V70 H0 V61 H30 V55 H0 Z"/>
+          </g>
+        </svg>
+        <figcaption>On dark: mark red, wordmark paper <code>#f5f0eb</code></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. Round avatar crop -->
+  <section>
+    <h2>5 · Round avatar crop</h2>
+    <div class="card">
+      <div class="crop on-paper">
+        <svg width="72" height="72" viewBox="0 0 64 64" fill="#201a15"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg>
+      </div>
+      <div class="crop on-ink">
+        <svg width="72" height="72" viewBox="0 0 64 64" fill="#ffffff"><path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/></svg>
+      </div>
+      <span class="label">Mark sits inside a 60-unit circle; corners of the doorway stay clear of the crop.</span>
+    </div>
+  </section>
+
+  <!-- 6. Lockup at header size -->
+  <section>
+    <h2>6 · Lockup at header size (~40 px tall)</h2>
+    <div class="card">
+      <svg width="234" height="40" viewBox="0 0 632 108" fill="#201a15" aria-label="happenings lockup">
+        <path transform="translate(0,10) scale(1.5)" fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+        <g transform="translate(124,4)">
+          <path d="M0 70 V6 H10 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+          <path transform="translate(56,0)" fill-rule="evenodd" d="M34 30 H44 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(112,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(168,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(224,0)" fill-rule="evenodd" d="M10 30 H30 A10 10 0 0 1 40 40 V55 H26 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M13 40 H27 A3 3 0 0 1 30 43 V44 A3 3 0 0 1 27 47 H13 A3 3 0 0 1 10 44 V43 A3 3 0 0 1 13 40 Z"/>
+          <path transform="translate(276,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+          <path transform="translate(332,0)" d="M0 30 H10 V70 H0 Z M2 18 H8 V25 H2 Z"/>
+          <path transform="translate(356,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+          <path transform="translate(412,0)" fill-rule="evenodd" d="M34 30 H44 V84 A10 10 0 0 1 34 94 H14 V84 H34 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(468,0)" d="M0 29 H40 V39 H10 V45 H40 V70 H0 V61 H30 V55 H0 Z"/>
+        </g>
+      </svg>
+    </div>
+    <div class="card dark" style="margin-top: 12px;">
+      <svg width="234" height="40" viewBox="0 0 632 108" aria-label="happenings lockup on dark">
+        <path transform="translate(0,10) scale(1.5)" fill="#e04a23" fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+        <g transform="translate(124,4)" fill="#f5f0eb">
+          <path d="M0 70 V6 H10 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+          <path transform="translate(56,0)" fill-rule="evenodd" d="M34 30 H44 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(112,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(168,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(224,0)" fill-rule="evenodd" d="M10 30 H30 A10 10 0 0 1 40 40 V55 H26 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M13 40 H27 A3 3 0 0 1 30 43 V44 A3 3 0 0 1 27 47 H13 A3 3 0 0 1 10 44 V43 A3 3 0 0 1 13 40 Z"/>
+          <path transform="translate(276,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+          <path transform="translate(332,0)" d="M0 30 H10 V70 H0 Z M2 18 H8 V25 H2 Z"/>
+          <path transform="translate(356,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+          <path transform="translate(412,0)" fill-rule="evenodd" d="M34 30 H44 V84 A10 10 0 0 1 34 94 H14 V84 H34 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+          <path transform="translate(468,0)" d="M0 29 H40 V39 H10 V45 H40 V70 H0 V61 H30 V55 H0 Z"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 7. Fake favicon tab -->
+  <section>
+    <h2>7 · 16 px favicon in a browser tab</h2>
+    <div class="card">
+      <div>
+        <div class="tabbar">
+          <div class="tab">
+            <svg width="16" height="16" viewBox="0 0 64 64" fill="#201a15" aria-label="favicon">
+              <path fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+            </svg>
+            <span>happenings — what’s on near you</span>
+            <span class="x">×</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

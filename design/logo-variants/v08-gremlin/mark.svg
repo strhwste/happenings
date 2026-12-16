@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Dogear — Happenings mascot</title>
+  <desc>A living gig flyer: folded corner, punched eye, torn hem, stick legs.</desc>
+  <g fill="currentColor">
+    <!-- body: portrait flyer, folded corner, scissor-cut hem, punched-out eye -->
+    <path fill-rule="evenodd" d="M16 10 H38 L50 22 V44 L46.2 48.2 L42.8 44.6 L38.6 47.2 L34.2 44.2 L30.6 48.4 L26.2 44.6 L22.6 46.6 L19.4 44.2 L16 44 Z M22.5 26 a6.5 6.5 0 1 0 13 0 a6.5 6.5 0 1 0 -13 0 Z"/>
+    <!-- tape strip across the top-left corner -->
+    <path d="M15.6 4.4 L21.3 10.7 L16.4 15.6 L10.7 9.3 Z"/>
+    <!-- stick legs with stub feet -->
+    <path d="M24.7 45 H27.7 V53.5 H28.7 V57 H21.2 V53.5 H24.7 Z M41.3 45 H44.3 V53.5 H47.3 V57 H39.3 V53.5 H41.3 Z"/>
+  </g>
+</svg>

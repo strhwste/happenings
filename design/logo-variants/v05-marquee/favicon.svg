@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-label="Happenings favicon">
+  <title>Happenings — marquee plaque, reduced for 16 px</title>
+  <!-- Plaque + knocked-out "h", bulb row dropped (would turn to mush at 16 px). -->
+  <path fill="currentColor" fill-rule="evenodd" d="M1.5 3.5 L10.5 3.5 L14.5 8 L10.5 12.5 L1.5 12.5 Z
+    M3 5 H5.3 V11.5 H3 Z
+    M3 8 A3 3 0 0 1 9 8 L6.8 8 A0.8 0.8 0 0 0 5.2 8 Z
+    M6.7 8 H9 V11.5 H6.7 Z"/>
+</svg>

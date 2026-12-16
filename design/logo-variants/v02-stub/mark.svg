@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Happenings mark">
+  <title>Happenings mark</title>
+  <desc>A portrait ticket/calendar stub torn in two by one bold zigzag tear across its width. The tear reads at 16 px and squinted.</desc>
+  <g fill="currentColor">
+    <!-- upper piece: stub body, lower edge is the torn zigzag -->
+    <path d="M8 4 H24 V20 L22 17 L20 19 L18 16 L16 18 L14 15 L12 17 L10 14 L8 16 Z"/>
+    <!-- lower piece: the stub strip, upper edge is the matching torn zigzag -->
+    <path d="M8 18.5 L10 16.5 L12 19.5 L14 17.5 L16 20.5 L18 18.5 L20 21.5 L22 19.5 L24 22.5 V28 H8 Z"/>
+  </g>
+</svg>

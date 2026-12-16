@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="currentColor" aria-label="happenings mark">
+  <!-- the event: solid center dot -->
+  <path d="M 18 24 A 6 6 0 1 1 30 24 A 6 6 0 1 1 18 24 Z"/>
+  <!-- inner ring, broken open bottom-left: the local scene, punched through -->
+  <path d="M 9.99 27.75 A 14.5 14.5 0 1 1 20.25 38.01 L 21.28 34.14 A 10.5 10.5 0 1 0 13.86 26.72 Z"/>
+  <!-- outer ring, broken open top-right: the event escapes into the network -->
+  <path d="M 45.73 18.18 A 22.5 22.5 0 1 1 29.82 2.27 L 28.79 6.13 A 18.5 18.5 0 1 0 41.87 19.21 Z"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 108" fill="currentColor">
+  <!-- doorway mark, scaled 1.5x, vertically centered against the wordmark -->
+  <path transform="translate(0,10) scale(1.5)" fill-rule="evenodd" d="M14 55 V26 A22 22 0 0 1 50 26 V55 Z M24 16 H29 V26 H40 V40 H35 V31 H29 V40 H24 Z"/>
+  <!-- wordmark "happenings" -->
+  <g transform="translate(124,4)">
+    <!-- h -->
+    <path d="M0 70 V6 H10 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+    <!-- a -->
+    <path transform="translate(56,0)" fill-rule="evenodd" d="M34 30 H44 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+    <!-- p -->
+    <path transform="translate(112,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+    <!-- p -->
+    <path transform="translate(168,0)" fill-rule="evenodd" d="M0 30 H24 A10 10 0 0 1 34 40 V60 A10 10 0 0 1 24 70 H10 V94 H0 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+    <!-- e -->
+    <path transform="translate(224,0)" fill-rule="evenodd" d="M10 30 H30 A10 10 0 0 1 40 40 V55 H26 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M13 40 H27 A3 3 0 0 1 30 43 V44 A3 3 0 0 1 27 47 H13 A3 3 0 0 1 10 44 V43 A3 3 0 0 1 13 40 Z"/>
+    <!-- n -->
+    <path transform="translate(276,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+    <!-- i (square dot) -->
+    <path transform="translate(332,0)" d="M0 30 H10 V70 H0 Z M2 18 H8 V25 H2 Z"/>
+    <!-- n -->
+    <path transform="translate(356,0)" d="M0 70 V30 H34 A10 10 0 0 1 44 40 V70 H34 V40 H10 V70 Z"/>
+    <!-- g -->
+    <path transform="translate(412,0)" fill-rule="evenodd" d="M34 30 H44 V84 A10 10 0 0 1 34 94 H14 V84 H34 V70 H10 A10 10 0 0 1 0 60 V40 A10 10 0 0 1 10 30 Z M15 40 H19 A5 5 0 0 1 24 45 V55 A5 5 0 0 1 19 60 H15 A5 5 0 0 1 10 55 V45 A5 5 0 0 1 15 40 Z"/>
+    <!-- s -->
+    <path transform="translate(468,0)" d="M0 29 H40 V39 H10 V45 H40 V70 H0 V61 H30 V55 H0 Z"/>
+  </g>
+</svg>

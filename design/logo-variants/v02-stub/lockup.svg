@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 48" role="img" aria-label="Happenings">
+  <title>Happenings lockup</title>
+  <desc>Torn stub symbol left of the lowercase wordmark "happenings".</desc>
+  <g fill="currentColor">
+    <!-- symbol: portrait stub with zigzag tear -->
+    <g transform="translate(1,6) scale(1.125)">
+      <path d="M8 4 H24 V20 L22 17 L20 19 L18 16 L16 18 L14 15 L12 17 L10 14 L8 16 Z"/>
+      <path d="M8 18.5 L10 16.5 L12 19.5 L14 17.5 L16 20.5 L18 18.5 L20 21.5 L22 19.5 L24 22.5 V28 H8 Z"/>
+    </g>
+    <!-- wordmark: hand-drawn geometric lowercase, p descenders cut at 45° -->
+    <g transform="translate(42,4)">
+      <path d="M0 2 H4 V14 H16 V28 H12 V18 H4 V28 H0 Z"/>
+      <path fill-rule="evenodd" d="M20 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M24 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+      <path d="M30 14 H34 V28 H30 Z"/>
+      <path d="M38 14 H42 V34 L38 38 Z"/>
+      <path fill-rule="evenodd" d="M40 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M44 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+      <path d="M58 14 H62 V34 L58 38 Z"/>
+      <path fill-rule="evenodd" d="M60 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M64 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+      <path fill-rule="evenodd" d="M78 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M82 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z M88 23 H93 V27.5 H88 Z"/>
+      <path d="M78 19 H92 V23 H78 Z"/>
+      <path d="M96 14 H112 V28 H108 V18 H100 V28 H96 Z"/>
+      <path d="M116 14 H120 V28 H116 Z"/>
+      <path d="M116 9 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 Z"/>
+      <path d="M124 14 H140 V28 H136 V18 H128 V28 H124 Z"/>
+      <path fill-rule="evenodd" d="M144 21 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 Z M148 21 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z"/>
+      <path d="M154 21 H158 V38 H154 Z"/>
+      <path d="M146 34 H158 V38 H146 Z"/>
+      <path d="M164 14 H178 V17 H168 V19 H178 V26 H176 V28 H164 V24 H174 V22 H164 Z"/>
+    </g>
+  </g>
+</svg>
