@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- hinge cap across the apex -->
+  <rect x="10" y="5" width="44" height="6" rx="2" fill="currentColor"/>
+  <!-- board: splayed legs, kicked feet, pointed notch between the legs -->
+  <path fill="currentColor" fill-rule="evenodd" d="M14 11 H50 L58 51 H62 V55 H42 L36 43 H28 L22 55 H2 V51 H6 Z M18 16 H46 V37 H18 Z"/>
+  <!-- chalk on the face: date block + two stroke lines -->
+  <rect x="21" y="19" width="6" height="6" fill="currentColor"/>
+  <rect x="30" y="20" width="13" height="4" fill="currentColor"/>
+  <rect x="21" y="28" width="17" height="4" fill="currentColor"/>
+  <!-- ground line seating the sign -->
+  <rect x="4" y="55" width="56" height="3" fill="currentColor"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.0 -41.0 430.0 138.0">
+  <g fill="none" stroke="currentColor" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round">
+    <path transform="translate(0 0)" d="M10 -30 L10 60"/><path transform="translate(0 0)" d="M10 14 C10 -4 40 -4 40 14 L40 60"/><path transform="translate(55 1)" d="M22 27 C34 27 39 35 39 45 C39 56 33 62 22 62 C11 62 6 55 6 45 C6 34 11 27 22 27 Z"/><path transform="translate(55 1)" d="M39 24 L39 62"/><path transform="translate(104 -1)" d="M12 27 L12 88"/><path transform="translate(104 -1)" d="M28 27 C40 27 45 35 45 45 C45 56 39 62 28 62 C17 62 12 55 12 45 C12 34 17 27 28 27 Z"/><path transform="translate(153 1)" d="M8 44 L36 44"/><path transform="translate(153 1)" d="M36 44 C36 33 30 26 22 26 C13 26 7 33 7 44 C7 55 13 62 22 62 C29 62 34 58 36 52"/><path transform="translate(200 0)" d="M10 27 L10 60"/><path transform="translate(200 0)" d="M10 38 C10 25 38 25 38 38 L38 60"/><path transform="translate(251 1)" d="M9 27 L9 60"/><path transform="translate(274 -1)" d="M10 27 L10 60"/><path transform="translate(274 -1)" d="M10 38 C10 25 38 25 38 38 L38 60"/><path transform="translate(325 1)" d="M22 27 C34 27 39 35 39 45 C39 56 33 62 22 62 C11 62 6 55 6 45 C6 34 11 27 22 27 Z"/><path transform="translate(325 1)" d="M39 27 L39 80 L28 85"/><path transform="translate(374 0)" d="M33 31 C31 26 25 25 20 26 C12 27 7 31 8 37 C9 43 16 45 22 46 C29 47 35 49 35 55 C35 61 28 64 21 63 C14 62 9 59 7 54"/>
+  </g>
+  <g fill="currentColor">
+    <path transform="translate(251 1)" d="M3 8 L15 6 L17 18 L5 20 Z"/>
+  </g>
+</svg>

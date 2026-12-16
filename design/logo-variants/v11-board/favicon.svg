@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- hinge cap -->
+  <rect x="8" y="4" width="48" height="7" rx="2" fill="currentColor"/>
+  <!-- board + splayed legs + feet + notch (chunkier rails, no ground) -->
+  <path fill="currentColor" fill-rule="evenodd" d="M14 11 H50 L57 44 H60 V50 H44 L37 42 H27 L20 50 H4 V44 H7 Z M18 16 H46 V36 H18 Z"/>
+  <!-- one chalk stroke, thick enough to survive 16 px -->
+  <rect x="24" y="22" width="16" height="7" fill="currentColor"/>
+</svg>
