@@ -44,26 +44,53 @@ one of them torn at the edge.
 | Ink | `#111111` | black version — the real logo |
 | Paper | `#FFFFFF` | reversed version |
 | Main | `#E4572E` | vermillion poster ink, colour mark |
-| Support | `#177E6E` | teal, flake dot of the wordmark only |
+| Support | — | dropped in the wordmark redraw (the redrawn i-dot is ink, not teal) |
 
 No gradients, no purple/indigo, no cream + terracotta. Black & white is the primary identity.
 
 ## Typography
 
-- Wordmark: lowercase **happenings** set in **Pacifico** (SIL Open Font License 1.1), downloaded
-  from DaFont (https://www.dafont.com/pacifico.font) and outlined to raw SVG paths — no font
-  dependency at render time. Unchanged across rework rounds; it still works.
-- Custom letter: the **“i”** is hand-drawn (font glyph replaced): a waivered brush stem plus an
-  irregular torn-paper flake as the dot, echoing the mark’s torn band edge. All other letters
-  are outlined Pacifico glyphs.
+- Wordmark: lowercase **happenings**, hand-drawn geometric slab letterforms (raw axis-aligned rect
+  paths, no font dependency, no cursive curves, no swashes). Monoline stroke weight 4 units — the
+  same slab family as the column’s 6-unit poster bands.
+- Custom letter: the **“i”** dot is the mark’s stepped-rip shape (full → in → out), echoing band 2’s
+  torn edge. The **“a”** and **“g”** bowls carry an open bottom-right aperture so they read as bowls,
+  not closed “o” rings.
+- The Pacifico wordmark was removed in the redraw round (see log below).
 
 ## Files
 
 - `mark.svg` — symbol only, viewBox 0 0 64 64, single `fill="currentColor"` path.
-- `lockup.svg` — horizontal mark + wordmark (viewBox 0 0 207.8 60), rebuilt on the final mark.
-- `wordmark.svg` — wordmark only, tight viewBox.
+- `lockup.svg` — horizontal mark + wordmark (viewBox 0 0 240 60), rebuilt on the final mark + redrawn wordmark.
+- `wordmark.svg` — wordmark only, tight viewBox 0 0 186 38.
 - `favicon.svg` — small-size variant (thicker bands, single-step rip).
 - `preview.html` — static sheet: black on white, white on black, 16/32/32/64 size tests on white
-  and dark, colour versions with hex codes, round-avatar crop, 40 px lockup, 16 px tab mock.
-  No JavaScript, no animation, no external resources.
+  and dark, colour versions (main only), lockup ladder on white and dark, 40 px lockup, round-avatar
+  crop, 16 px tab mock. No JavaScript, no animation, no external resources.
 - `NOTES.md` — this file.
+
+## Wordmark redraw log (queued round)
+
+- **What clashed:** the Pacifico cursive wordmark fought the column’s brutal geometry — curved
+  swashes and organic brush stems against straight-sided slab bands and a flush cap. The two read as
+  unrelated systems. Owner approved a redraw; the **mark was kept** (it had passed the squint test).
+- **What changed:**
+  - New hand-drawn geometric lowercase **happenings**: monoline slab strokes, straight-sided, no
+    cursive curves, no swashes, no font dependency (raw rect paths).
+  - Stroke weight 4 units, same slab family as the column’s 6-unit poster bands (bands vs strokes
+    tested side by side in the lockup).
+  - ONE custom detail echoing the mark: the **“i” dot is the stepped-rip shape** (full → in → out),
+    mirroring band 2’s torn edge. At 16 px it smooths to a plain dot without noise.
+  - **“a”/“g” bowls** get an open bottom-right aperture so they read as bowls, not closed “o” rings
+    (the first closed-ring draft read as “hoppennings”).
+  - x-height 18 ≈ tube width 20, so mark and wordmark share one proportion; wordmark optically
+    centred on the tube; mark-to-wordmark gap = one x-height.
+  - Support teal `#177E6E` **dropped**: the redrawn dot is ink (`currentColor`), not teal. Palette is
+    now `#111111` / `#FFFFFF` / `#E4572E` only.
+- **Why:** one visual language (slab, straight, torn-edge detail) for mark + wordmark, identity kept
+  black & white, and small-size resilience.
+- **Raster tests (headless Chrome, /tmp/opencode):** lockup 256/64/32/16 on white and on `#111`;
+  squint blur at 256 (mark + wordmark read as one system); 40 px header; 16 px tab mock. 32/64/256
+  are clean; the squint reads as column + wordmark. At 16 px the wordmark sits at the legibility
+  floor and the mark anchors the lockup — letterforms are already curve-free, so no further
+  simplification was required. `mark.svg` / `favicon.svg` untouched (no test forced a tweak).

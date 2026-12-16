@@ -15,8 +15,8 @@ on tonight* — Happenings does that for everyone, once, and shares it.
   apex, poster face with two chalk marks. One object that means "come in, something's on".
 - **Wordmark:** lowercase `happenings`, free 123Marker letterforms outlined to paths, with the
   hand-drawn "i" (rounded marker stem + tilted square chalk dot) as the one custom letter.
-- **Ink:** open-sign red `#E03E36` on paper white / ink black. Black & white is the real logo;
-  the red is the print ink, never a decoration.
+- **Ink:** riso pink `#F0388B` on paper white / ink black (owner decision). Black & white is the
+  real logo; the pink is the print ink, never a decoration.
 - **Swap note:** if **Marquee** (v05) wins, the language keeps its structure but the motif becomes
   the static bulb row ("Bulb Row") and the wordmark becomes the custom stroke set.
 
@@ -38,7 +38,7 @@ on tonight* — Happenings does that for everyone, once, and shares it.
 | --- | --- | --- |
 | `color.paper` | `#FFFFFF` | page surface |
 | `color.ink` | `#111111` | text, primary shapes |
-| `color.accent` | `#E03E36` | open-sign red: links, active marks, one CTA per view |
+| `color.accent` | `#F0388B` | riso pink: links, active marks, one CTA per view (owner decision) |
 | `color.accent-deep` | `#8A1210` | reserved: errors/crisis only, never brand |
 | `color.chalk` | `#F5F0EB` | secondary surface, sheet background |
 | `color.mute` | `#6E675f` | metadata, secondary text |
@@ -79,8 +79,12 @@ on tonight* — Happenings does that for everyone, once, and shares it.
 - No confetti, no success animations, no parallax, no auto-carousels.
 - No stock photos of people; flyers are shown as printed objects, never as faces.
 
-## 8. Open decisions
+## 8. Status of open decisions (2026-12-16, owner)
 
-- Winner identity (Sidewalk recommended; Marquee, Kiosk, Gremlin, Blocks, Stub are live alternatives).
-- Whether Säule (v09) gets a wordmark redraw or stays cut.
-- v07 Maybe verdict pending.
+- **Mark:** the owner draws it themselves. Supporting takes live in `design/logo-variants/`
+  (v11-board34 = orchestrator pick, v11-board = flat take); head-to-head sheet in
+  `design/issue-55/sidewalk-headtohead.html`. No further subagent logo rounds.
+- **Ink:** riso pink `#F0388B` (tokens updated).
+- **Website rounds:** ON HOLD until the owner says go.
+- v09 Säule wordmark redraw: delivered (geometric slab lowercase, stepped-rip i-dot) — kept on
+  the branch as a reference take, superseded by the owner's own mark work.
